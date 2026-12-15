@@ -268,6 +268,39 @@ export const EXPERIENCES: Experience[] = [
  */
 export const PROJECTS: Project[] = [
   {
+    id: "meuve",
+    name: "Meuve",
+    category: "lifestyle",
+    platforms: ["iOS"],
+    techStack: ["React Native", "Swift"],
+    featured: true,
+    role: "Senior React Native & iOS Developer",
+    iconName: "Clapperboard",
+    gradient: "linear-gradient(135deg, #7c3aed 0%, #be123c 100%)",
+    logoUrl: "/apps/meuve.png",
+    appStoreUrl: "https://apps.apple.com/in/app/meuve/id6642683800",
+    previewHighlight: {
+      tag: "OTT Streaming",
+      metric: "Movies, Series & Offline Downloads",
+      detail: "Subscription • HD to UHD • iOS",
+    },
+    keyPoints: [
+      "🎬 Movies & web series library",
+      "💳 Subscription streaming",
+      "📥 Offline downloads on iPhone & iPad",
+      "📺 HD, FHD, and UHD playback",
+    ],
+    aboutProject:
+      "Subscription OTT app for movies and web series, with offline downloads on iPhone and iPad and playback in HD, FHD, and UHD. Members browse genres, trending titles, and recommendations, and can stream on the app or at meuve.com. Published on the Apple App Store.",
+    keyFeatures: [
+      "Streaming Library: Movies and web series across genres, with new titles added on an ongoing basis.",
+      "Subscriptions: Unlimited viewing on a monthly plan.",
+      "Offline Downloads: Save shows and movies on iPhone and iPad to watch without a connection.",
+      "Playback Quality: Streams in HD, FHD, and UHD.",
+      "Discovery: Browse categories, search titles, and get recommendations from viewing history.",
+    ],
+  },
+  {
     id: "spf",
     name: "SPF – Tan Timer & UV Tracker",
     category: "health",
@@ -492,6 +525,9 @@ export const PROJECTS: Project[] = [
     techStack: [
       "React Native",
       "Swift",
+      "GraphQL",
+      "SQLite",
+      "Shopify",
       "Firebase",
       "Superwall",
       "Stripe",
@@ -508,14 +544,14 @@ export const PROJECTS: Project[] = [
       "https://play.google.com/store/apps/details?id=com.app.wearedetailing",
     previewHighlight: {
       tag: "Auto Detailing Hub",
-      metric: "Education & E-Commerce",
-      detail: "Swift • Superwall • Stripe • Firebase FCM",
+      metric: "Detailer Courses & In-App Shop",
+      detail: "GraphQL • SQLite • Shopify • Superwall • Stripe",
     },
     keyPoints: [
-      "🚗 Professional Detailing Training & E-Commerce",
-      "⚡ Superwall Subscriptions & Video Masterclasses",
-      "💳 Stripe Secure In-App Checkout",
-      "🔔 Firebase Cloud Messaging Updates",
+      "🚗 Courses & lessons stored in SQLite",
+      "🛒 Shopify catalog & checkout via GraphQL",
+      "⚡ Paywalled courses with Superwall & Stripe",
+      "🔔 Push notifications through FCM",
     ],
     aboutProject:
       "Developed and maintained a mobile platform for professional car detailing education, training, and e-commerce. Integrated subscriptions, secure payments, push notifications, and third-party SDKs including Superwall and Firebase. Optimized application performance, resolved production issues, and published regular updates on both the Apple App Store and Google Play Store.",

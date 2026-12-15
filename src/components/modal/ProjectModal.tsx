@@ -6,6 +6,7 @@ import {
   Apple,
   Calendar,
   CheckCircle2,
+  Clapperboard,
   Compass,
   Cpu,
   Gift,
@@ -96,6 +97,8 @@ export const ProjectModal: React.FC<ProjectModalProps> = ({ project, onClose }) 
         return <Activity size={36} />;
       case 'Calendar':
         return <Calendar size={36} />;
+      case 'Clapperboard':
+        return <Clapperboard size={36} />;
       case 'Star':
         return <Star size={36} />;
       case 'Tag':

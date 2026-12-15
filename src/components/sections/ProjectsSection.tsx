@@ -4,6 +4,7 @@ import {
   Apple,
   ArrowRight,
   Calendar,
+  Clapperboard,
   Compass,
   Gift,
   HeartPulse,
@@ -79,6 +80,8 @@ export const ProjectsSection: React.FC = () => {
         return <Activity size={size} />;
       case 'Calendar':
         return <Calendar size={size} />;
+      case 'Clapperboard':
+        return <Clapperboard size={size} />;
       case 'Star':
         return <Star size={size} />;
       case 'Tag':
