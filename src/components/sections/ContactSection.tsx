@@ -6,7 +6,6 @@ import { useScrollReveal } from '../../hooks/useScrollReveal';
 import { Button } from '../common/Button';
 import { SectionHeading } from '../common/SectionHeading';
 import {
-  GitHubIcon,
   LinkedInIcon,
   InstagramIcon,
   ThreadsIcon,
@@ -84,8 +83,6 @@ export const ContactSection: React.FC = () => {
 
   const getSocialIcon = (iconName: string) => {
     switch (iconName) {
-      case 'Github':
-        return <GitHubIcon size={18} />;
       case 'Linkedin':
         return <LinkedInIcon size={18} />;
       case 'Instagram':

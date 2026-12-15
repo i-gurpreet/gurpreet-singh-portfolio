@@ -4,7 +4,7 @@ import { useLanguage } from '../../context/LanguageContext';
 import { LanguageSelector } from '../common/LanguageSelector';
 import { ThemeToggle } from '../common/ThemeToggle';
 import { CONTACT_INFO, PERSONAL_DETAILS } from '../../data/portfolioData';
-import { GitHubIcon, LinkedInIcon } from '../common/SocialIcons';
+import { LinkedInIcon } from '../common/SocialIcons';
 
 
 export const Navbar: React.FC = () => {
@@ -63,15 +63,6 @@ export const Navbar: React.FC = () => {
         <div className="nav-actions-group">
           <div className="nav-social-icons">
             <a
-              href={CONTACT_INFO.githubUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="nav-icon-link"
-              aria-label="GitHub Profile"
-            >
-              <GitHubIcon size={18} />
-            </a>
-            <a
               href={CONTACT_INFO.linkedinUrl}
               target="_blank"
               rel="noopener noreferrer"
@@ -110,16 +101,6 @@ export const Navbar: React.FC = () => {
           </a>
         ))}
         <div className="mobile-drawer-socials">
-          <a
-            href={CONTACT_INFO.githubUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="nav-icon-link"
-            aria-label="GitHub Profile"
-          >
-            <GitHubIcon size={20} />
-            <span>GitHub</span>
-          </a>
           <a
             href={CONTACT_INFO.linkedinUrl}
             target="_blank"

@@ -3,7 +3,6 @@ import { ArrowUp, Mail } from 'lucide-react';
 import { useLanguage } from '../../context/LanguageContext';
 import { CONTACT_INFO, PERSONAL_DETAILS } from '../../data/portfolioData';
 import {
-  GitHubIcon,
   LinkedInIcon,
   InstagramIcon,
   ThreadsIcon,
@@ -28,17 +27,6 @@ export const Footer: React.FC = () => {
           </div>
 
           <div className="footer-links-row">
-            <a
-              href={CONTACT_INFO.githubUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="footer-minimal-link"
-              aria-label="GitHub Profile"
-            >
-              <GitHubIcon size={16} />
-              <span>GitHub</span>
-            </a>
-            <span className="footer-dot-sep">·</span>
             <a
               href={CONTACT_INFO.linkedinUrl}
               target="_blank"

@@ -38,16 +38,8 @@ export const PROFILE_LINKS: ProfileLink[] = [
     id: "linkedin",
     name: "LinkedIn",
     handle: "Gurpreet Singh",
-    url: "https://linkedin.com",
+    url: "https://www.linkedin.com/in/gurpreet-singh-666a761b1",
     iconName: "Linkedin",
-    isPrimary: true,
-  },
-  {
-    id: "github",
-    name: "GitHub",
-    handle: "Gurpreet Singh",
-    url: "https://github.com",
-    iconName: "Github",
     isPrimary: true,
   },
   {
@@ -80,7 +72,7 @@ export const CONTACT_INFO: ContactDetails = {
   phone: "+91 79888 98159",
   location: PERSONAL_DETAILS.location,
   address: PERSONAL_DETAILS.address,
-  linkedinUrl: "https://linkedin.com",
+  linkedinUrl: "https://www.linkedin.com/in/gurpreet-singh-666a761b1",
   githubUrl: "https://github.com",
 };
 
